@@ -1,3 +1,5 @@
+
+
 # Nuxt 3 + Lucia Auth + Drizzle ORM + Turso
 
 A barebone full-stack Nuxt 3 starter template with Authentication, and SQLite DB for your next SaaS app.
@@ -28,7 +30,7 @@ cp .env.example .env
 
 Setup turso and fill in the turso db credentials
 
-### Update the scheme
+### Update the schema
 
 Update the schema to fit your needs in [database/schema.ts](server/database/schema.ts) folder
 
